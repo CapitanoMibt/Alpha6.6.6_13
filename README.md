@@ -3,10 +3,10 @@
 
 Custom version / build of Minecraft **Alpha 6.6.6_13**.
 
-## 📥 Download
+##  Download
 You can download the latest build from the **[Releases](../../releases)** page.
 
-## 🛠 Installation
+##  Installation
 
 ### Option 1: Using a Custom Launcher (TLauncher, Prism Launcher, MultiMC, etc.)
 1. Download the archive from the **Releases** section.
@@ -22,11 +22,6 @@ You can download the latest build from the **[Releases](../../releases)** page.
 2. Extract it to any folder on your PC.
 3. Run the included launcher executable to start the game.
 
-## ✨ Features & Changes
-- *[Add your custom features, changes, or lore here]*
-- *[Example: Modified world generation]*
-- *[Example: Custom main menu and audio]*
-
-## ⚠️ Notes
+##  Notes
 - Requires **Java 8** (recommended for older Alpha versions).
 - Make sure to back up your existing worlds before playing.
